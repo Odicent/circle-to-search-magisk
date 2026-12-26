@@ -4,25 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:search" content="README for circle-to-search-magisk, a Magisk module that enables Google Circle to Search. Install steps, log location, file list, troubleshooting, and credits.">
-<title>circle-to-search-magisk README</title>
-<style>
-:root { color-scheme: light; --bg:#fff; --fg:#1f2328; --muted:#59636e; --code:#f6f8fa; --border:#d1d9e0; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --code:#161b22; --border:#30363d; } }
-:root[data-theme="dark"] { color-scheme: dark; --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --code:#161b22; --border:#30363d; }
-body { margin:0; background:var(--bg); color:var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.6; }
-main { box-sizing:border-box; max-width:820px; margin:0 auto; padding: calc(env(safe-area-inset-top,0px) + 16px) 16px calc(env(safe-area-inset-bottom,0px) + 24px); }
-h1,h2,h3 { line-height:1.25; }
-h1 { border-bottom:1px solid var(--border); padding-bottom:.3em; }
-h2 { border-bottom:1px solid var(--border); padding-bottom:.3em; margin-top:1.8em; }
-a { color:#2f81f7; }
-code { background:var(--code); padding:.15em .35em; border-radius:6px; font-size:.9em; }
-pre { background:var(--code); padding:12px; border-radius:6px; overflow-x:auto; }
-pre code { background:none; padding:0; }
-blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:.25em solid var(--border); }
-.table-wrap { overflow-x:auto; }
-table { border-collapse:collapse; width:100%; }
-th,td { border:1px solid var(--border); padding:6px 10px; text-align:left; }
-</style>
 </head>
 <body>
 <main>
